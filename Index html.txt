@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acuaponía y Materias Escolares</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin:0;
+        background:#e8f5e9;
+        color:#333;
+    }
+
+    header{
+        background:#2e7d32;
+        color:white;
+        text-align:center;
+        padding:30px;
+    }
+
+    header h1{
+        margin:0;
+        font-size:40px;
+    }
+
+    .contenedor{
+        width:90%;
+        margin:auto;
+        padding:20px;
+    }
+
+    .seccion{
+        background:white;
+        margin:20px 0;
+        padding:20px;
+        border-radius:15px;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .materias{
+        display:flex;
+        gap:20px;
+        flex-wrap:wrap;
+    }
+
+    .card{
+        flex:1;
+        min-width:250px;
+        background:#f1f8e9;
+        padding:15px;
+        border-radius:10px;
+        border-left:6px solid #43a047;
+    }
+
+    h2{
+        color:#1b5e20;
+    }
+
+    h3{
+        color:#2e7d32;
+    }
+
+    footer{
+        background:#1b5e20;
+        color:white;
+        text-align:center;
+        padding:15px;
+        margin-top:20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>La Acuaponía y las Materias Escolares</h1>
+    <p>Proyecto interdisciplinario sobre la acuaponía</p>
+</header>
+
+<div class="contenedor">
+
+    <!-- SECCION 1 -->
+    <div class="seccion">
+        <div class="materias">
+
+            <div class="card">
+                <h2>Historia</h2>
+                <p>
+                    La acuaponía tiene antecedentes en civilizaciones antiguas como los aztecas
+                    con las chinampas y en Asia con el cultivo de arroz y peces.
+                    Hoy en día es una técnica moderna y sustentable.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Matemáticas</h2>
+                <p>
+                    En la acuaponía se usan cálculos para medir el nivel del agua,
+                    el crecimiento de peces y plantas, además de controlar cantidades
+                    de alimento y temperatura.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SECCION 2 -->
+    <div class="seccion">
+        <div class="materias">
+
+            <div class="card">
+                <h2>Páginas Web</h2>
+                <p>
+                    Las páginas web ayudan a compartir información sobre sistemas
+                    acuapónicos, cuidados de peces y venta de productos sustentables.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Diseño Digital</h2>
+                <p>
+                    El diseño digital se utiliza para crear logotipos, carteles,
+                    infografías y contenido visual relacionado con la acuaponía.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SECCION 3 -->
+    <div class="seccion">
+        <div class="materias">
+
+            <div class="card">
+                <h2>Economía</h2>
+                <p>
+                    La acuaponía puede generar ingresos mediante la venta de peces
+                    y vegetales, además de reducir costos de agua y fertilizantes.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Filosofía</h2>
+                <p>
+                    Esta técnica promueve la reflexión sobre el cuidado del medio ambiente,
+                    la relación del ser humano con la naturaleza y el consumo responsable.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SECCION 4 -->
+    <div class="seccion">
+        <div class="materias">
+
+            <div class="card">
+                <h2>Derechos Humanos</h2>
+                <p>
+                    La acuaponía contribuye al derecho a una alimentación saludable
+                    y al acceso sostenible a recursos naturales.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Igualdad de Género</h2>
+                <p>
+                    Mujeres y hombres pueden participar en proyectos acuapónicos,
+                    promoviendo igualdad de oportunidades y trabajo colaborativo.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SECCION 5 -->
+    <div class="seccion">
+        <div class="materias">
+
+            <div class="card">
+                <h2>Artes</h2>
+                <p>
+                    La acuaponía inspira dibujos, pinturas y proyectos creativos
+                    relacionados con la naturaleza y la sustentabilidad.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Inglés</h2>
+                <p>
+                    En inglés se pueden aprender palabras como:
+                    <br><br>
+                    Fish = pez<br>
+                    Water = agua<br>
+                    Plants = plantas<br>
+                    Sustainable = sustentable
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SECCION 6 -->
+    <div class="seccion">
+        <div class="materias">
+
+            <div class="card">
+                <h2>Biología</h2>
+                <p>
+                    La biología estudia la relación entre peces, bacterias y plantas
+                    dentro del ecosistema acuapónico, permitiendo el reciclaje natural
+                    de nutrientes.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Conclusión</h2>
+                <p>
+                    La acuaponía es un sistema sustentable que puede relacionarse con
+                    muchas materias escolares y ayuda a comprender la importancia del
+                    cuidado ambiental.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    Proyecto Escolar de Acuaponía
+</footer>
+
+</body>
+</html>
